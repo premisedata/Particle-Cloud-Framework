@@ -38,7 +38,7 @@ setup(
     ''',
     install_requires=[
         "azure-storage-common==1.4.0",
-        "azure-storage-blob==1.5.0",
+        "azure-storage-blob==12.13.0",
         "azure-common==1.1.20",
         "azure-mgmt-compute==4.6.2",
         "azure-mgmt-resource==2.1.0",
